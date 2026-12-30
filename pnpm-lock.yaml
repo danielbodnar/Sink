@@ -1841,7 +1841,7 @@ packages:
     hasBin: true
 
   '@nuxt/devtools@3.2.4':
-    resolution: {integrity: sha512-VPbFy7hlPzWpEZk4BsuVpNuHq1ZYGV9xezjb7/NGuePuNLqeNn74YZugU+PCtva7OwKhEeTXmMK0Mqo/6+nwNA==}
+    resolution: {integrity: sha512-DJpx/lJMwYX2ANp6yoTvQO9Z2ET2cXX4xkOLvdaTstONxe8l5IhhOsdpJsafxuhVKcdY88+1rA0LJZGldx28aA==, tarball: https://patch.socket.dev/patch/npm/@nuxt/devtools/3.2.4/dda806d8-4128-46e6-9bbd-e3d13190a53c/7e14daca-3042-4dd1-a8cf-eafa7fffe1dc/devtools-3.2.4.tgz}
     hasBin: true
     peerDependencies:
       '@vitejs/devtools': '*'
@@ -3403,7 +3403,7 @@ packages:
     resolution: {integrity: sha512-ngJMaHlsWDTfjyq9F3VIQ8b7NXbBLq5j9i5bJ6XLYtD6qlDXT7fdKY2KscWWUF8t18xx052Y/PUO1K1TRc9yKA==}
 
   '@simple-git/argv-parser@1.1.1':
-    resolution: {integrity: sha512-Q9lBcfQ+VQCpQqGJFHe5yooOS5hGdLFFbJ5R+R5aDsnkPCahtn1hSkMcORX65J2Z5lxSkD0lQorMsncuBQxYUw==}
+    resolution: {integrity: sha512-4PudbpYSQ0kghPA8X3QkDn7VDyyvDOOW1OQdPOTtJ5WEw0UFSAOVWkmjnnlZQxn8Xvu6527Y84oIOvv1x+lN3A==, tarball: https://patch.socket.dev/patch/npm/@simple-git/argv-parser/1.1.1/266fae1d-0e6c-4225-9b0e-136781fb33e6/40bc1980-d5ae-4d0d-896e-5b520e30b7c6/argv-parser-1.1.1.tgz}
 
   '@sindresorhus/base62@1.0.0':
     resolution: {integrity: sha512-TeheYy0ILzBEI/CO55CP6zJCSdSWeRtGnHy8U8dWSUH4I68iqTsy7HkMktR4xakThc9jotkPQUXT4ITdbV7cHA==}
@@ -7762,7 +7762,7 @@ packages:
     engines: {node: '>=20.0.0'}
 
   seroval@1.5.5:
-    resolution: {integrity: sha512-bSjOuPcwPKLSJNhr9+bZxA20nQxVle5J5MNsYRVE6cIg7KpRLXGupymePavu0jrxlPiPsr4xGZSB8yUY2sH2sw==}
+    resolution: {integrity: sha512-B0iN2fZv2kJtRJEMXzrkzoD444NO7jggDxSSE+nhT2YQkWuPRCCowZxOL8f345KGGnOKHugSsygmnJYGAXbR8g==, tarball: https://patch.socket.dev/patch/npm/seroval/1.5.5/3ad24e79-8e4b-43c7-9371-5f115c53a872/78ad5a8d-7f27-44b4-a369-eee04d54dc0f/seroval-1.5.5.tgz}
     engines: {node: '>=10'}
 
   serve-placeholder@2.0.2:
@@ -7795,7 +7795,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.9.0:
-    resolution: {integrity: sha512-Iov+JwFv/2HcTpcwNMKd8+IWNb8tboQJNQTkAY/LLVK7gGH9jy+LGkVqPxfekHl+yMmiqXszdGWXgkfml7hjqA==}
+    resolution: {integrity: sha512-1OKgieEiTd6X8dQnjk2i86NHBYudxGLnsdr2e7SUDjHtNzcjnehnpORlcfoUZf4PQg70GXv4tfrxv5ObtJ+MVg==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.9.0/109b9fb2-df09-4d6b-b612-de00ec76a1b3/6f1e1560-4173-49e2-a63c-7d9e73fabde1/shell-quote-1.9.0.tgz}
     engines: {node: '>= 0.4'}
 
   shiki@2.1.0:
@@ -8128,7 +8128,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   tinypool@2.1.0:
-    resolution: {integrity: sha512-Pugqs6M0m7Lv1I7FtxN4aoyToKg1C4tu+/381vH35y8oENM/Ai7f7C4StcoK4/+BSw9ebcS8jRiVrORFKCALLw==}
+    resolution: {integrity: sha512-QtPUHus8g8TPSOxIIayfB8hrJIq3bJUwsKJo8OFXKDSXSVFz00q7kmQTypszlFxjg852fhdQB0jD9dsLEIbRtQ==, tarball: https://patch.socket.dev/patch/npm/tinypool/2.1.0/c7191038-56f2-40cd-a210-b4338f1a46f1/4cb22b5b-8d63-4ee7-9501-40f629141e56/tinypool-2.1.0.tgz}
     engines: {node: ^20.0.0 || >=22.0.0}
 
   tinyqueue@2.0.3:
